@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/quietzone-dashboard/static/css/main.f23e141c.css",
+    "main.js": "/quietzone-dashboard/static/js/main.0d14de05.js",
+    "static/js/453.dd5dfd58.chunk.js": "/quietzone-dashboard/static/js/453.dd5dfd58.chunk.js",
+    "static/media/logo.svg": "/quietzone-dashboard/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/quietzone-dashboard/index.html",
+    "main.f23e141c.css.map": "/quietzone-dashboard/static/css/main.f23e141c.css.map",
+    "main.0d14de05.js.map": "/quietzone-dashboard/static/js/main.0d14de05.js.map",
+    "453.dd5dfd58.chunk.js.map": "/quietzone-dashboard/static/js/453.dd5dfd58.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f23e141c.css",
+    "static/js/main.0d14de05.js"
+  ]
+}
